@@ -1,0 +1,13 @@
+=== LAPORAN ANALISIS TEKS ===
+Jumlah baris: 1
+Jumlah kata: 10
+5 kata yang paling sering muncul: yang, kalimat, adalah, satuan, bahasa
+Jumlah huruf vokal: 26
+Jumlah huruf konsonan: 39
+
+=== Grafik Frekuensi Kata ===
+yang            ##
+kalimat         #
+adalah          #
+satuan          #
+bahasa          #
